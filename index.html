@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopBridge</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body>
+    <!--Nabvar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+
+           <a class="navbar-brand fw-bold" href="#">
+              <i class="bi bi-bag-check-fill me-2"></i>ShopBridge
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                       <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                       <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                       <a class="nav-link" href="#shop">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                       <a class="nav-link" href="#cart">Cart</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex me-3" role="search">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="Search products..." aria-label="Search">
+                </form>
+      
+                <div class="d-flex align-items-center">
+                    <a href="#" class="btn btn-outline-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#authModal">Login</a>
+                    <a href="#" class="btn btn-danger btn-sm" data-bs-toggle="modal" data-bs-target="#authModal">Register</a>
+                </div>
+            </div>
+            <button class="btn btn-outline-dark position-relative me-3">
+              <i class="bi bi-cart3 text-white hover:text-danger"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+            </button>
+        </div>
+    </nav>
+
+    <!--Hero section-->
+    <section class="py-5 bg-light" id="home">
+        <div class="container col-xxl-10 px-4 py-5">
+            <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+      
+                <div class="col-10 col-sm-8 col-lg-6">
+                    <img src="/img/shopping cart.jpg" class="d-block mx-lg-auto img-fluid rounded-3 shadow-lg" alt="ShopBridge Hero Image" width="700" height="300" loading="lazy">
+                </div>
+      
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold lh-1 mb-3 text-dark">Bridging You to Your <span class="text-danger">Next Favorite Thing.</span></h1>
+                    <p class="lead">Experience the ultimate shopping journey with ShopBridge. From premium fashion to cutting-edge electronics, we bring the world's best brands right to your doorstep.</p>
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                        <button type="button" class="btn btn-danger btn-lg px-4 me-md-2 fw-bold">Shop Now</button>
+                        <button type="button" class="btn btn-outline-secondary btn-lg px-4">New Arrivals</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--About Section-->
+    <section class="py-5" id="about">
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="position-relative">
+              <img src="/img/about.jpg" class="img-fluid rounded-4 shadow" alt="Our Team">
+              <div class="position-absolute bottom-0 end-0 bg-danger text-white p-4 rounded-3 m-3 d-none d-md-block shadow-lg">
+                <h3 class="fw-bold mb-0">10+</h3>
+                <p class="small mb-0">Years of Excellence</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <h6 class="text-danger fw-bold text-uppercase">About ShopBridge</h6>
+            <h2 class="display-5 fw-bold mb-4">Your Global Gateway to Premium Shopping</h2>
+            <p class="lead text-muted mb-4">
+             Founded in 2016, ShopBridge started with a simple mission: to bridge the gap between world-class brands and savvy shoppers.
+            </p>
+            <p class="mb-4">
+             We curate only the finest products, ensuring that every item delivered to your door meets our rigorous standards for quality and sustainability. Whether you're looking for the latest tech or timeless fashion, we are here to make your experience seamless.
+            </p>
+        
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-check-circle-fill text-success me-2"></i>
+                  <span class="fw-semibold">Global Shipping</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <span class="fw-semibold">24/7 Support</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <span class="fw-semibold">Secure Payments</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <span class="fw-semibold">Easy Returns</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!--Shop-->
+  <section class="py-5" id="shop">
+    <div class="container">
+      <div class="row mb-4 align-items-center">
+        <div class="col-md-6">
+          <h2 class="fw-bold">Our Collection</h2>
+          <p class="text-muted">Discover our latest arrivals and trending products.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="dropdown">
+            <button class="btn btn-outline-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">
+              Sort By: Featured
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Price: Low to High</a></li>
+              <li><a class="dropdown-item" href="#">Price: High to Low</a></li>
+              <li><a class="dropdown-item" href="#">Newest First</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+      <!-- Product 1 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm product-card">
+            <div class="position-relative overflow-hidden">
+              <span class="badge bg-danger position-absolute m-2 top-0 start-0">Sale</span>
+              <img src="./img/shop/img1.jpg" class="card-img-top rounded-3" alt="Product">
+            </div>
+            <div class="card-body px-0">
+              <p class="text-muted small mb-1">Ready to Wear</p>
+              <h6 class="card-title fw-bold mb-2">Kurta Trouser</h6>
+              <div class="d-flex align-items-center mb-2">
+                <span class="text-danger fw-bold me-2">Rs. 3,000</span>
+                <span class="text-muted text-decoration-line-through small">Rs. 3,980</span>
+              </div>
+              <button class="btn btn-dark btn-sm w-100 mt-2">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      <!-- Product 2 -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="card h-100 border-0 shadow-sm product-card">
+            <img src="/img/shop/img2.jpg" class="card-img-top rounded-3" alt="Product">
+            <div class="card-body px-0">
+              <p class="text-muted small mb-1">Accessories</p>
+              <h6 class="card-title fw-bold mb-2">Canvas Bags</h6>
+              <div class="text-danger fw-bold mb-2">Rs. 2,790</div>
+                <button class="btn btn-dark btn-sm w-100 mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+      <!-- Product 3 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="./img/shop/img3.jpg" class="card-img-top rounded-3" alt="Product">
+              <div class="card-body px-0">
+                <p class="text-muted small mb-1">Unstitched</p>
+                <h6 class="card-title fw-bold mb-2">Embroidered 3 Piece</h6>
+                <div class="text-danger fw-bold mb-2">Rs. 6,000</div>
+                  <button class="btn btn-dark btn-sm w-100 mt-2">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+
+      <!-- Product 4 -->
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card h-100 border-0 shadow-sm product-card">
+              <img src="./img/shop/img4.jpg" class="card-img-top rounded-3" alt="Product">
+              <div class="card-body px-0">
+                <p class="text-muted small mb-1">Women Abaya</p>
+                <h6 class="card-title fw-bold mb-2">Abaya</h6>
+                <div class="text-danger fw-bold mb-2">Rs. 3,290</div>
+                  <button class="btn btn-dark btn-sm w-100 mt-2">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Cart-->
+      <section class="py-5 bg-light" id="cart">
+        <div class="container">
+          <h2 class="fw-bold mb-4">Your Shopping Cart</h2>
+    
+          <div class="row g-4">
+            <div class="col-lg-8">
+              <div class="card border-0 shadow-sm mb-3">
+                <div class="card-body">
+                  <div class="row align-items-center mb-4">
+                    <div class="col-3 col-md-2">
+                      <img src="img/shop/img3.jpg" class="img-fluid rounded" alt="Product">
+                    </div>
+                    <div class="col-5 col-md-6">
+                      <h6 class="fw-bold mb-1">Embroidered 3 Piece</h6>
+                      <p class="text-muted small mb-0">Color: Black</p>
+                    </div>
+                    <div class="col-4 col-md-4 text-end">
+                      <div class="fw-bold mb-2">Rs. 6,000</div>
+                        <div class="input-group input-group-sm w-75 ms-auto">
+                          <button class="btn btn-outline-secondary" type="button">-</button>
+                          <input type="text" class="form-control text-center" value="1">
+                          <button class="btn btn-outline-secondary" type="button">+</button>
+                        </div>
+                        <button class="btn btn-link btn-sm text-danger mt-2 p-0 text-decoration-none">Remove</button>
+                      </div>
+                    </div>
+                    <hr>
+                    <div class="row align-items-center mb-2">
+                      <div class="col-3 col-md-2">
+                        <img src="img/shop/img2.jpg" class="img-fluid rounded" alt="Product">
+                      </div>
+                      <div class="col-5 col-md-6">
+                        <h6 class="fw-bold mb-1">Canvas Bags</h6>
+                        <p class="text-muted small mb-0">Color: Beige & Black</p>
+                      </div>
+                      <div class="col-4 col-md-4 text-end">
+                        <div class="fw-bold mb-2">Rs. 2,790</div>
+                          <div class="input-group input-group-sm w-75 ms-auto">
+                            <button class="btn btn-outline-secondary" type="button">-</button>
+                            <input type="text" class="form-control text-center" value="1">
+                            <button class="btn btn-outline-secondary" type="button">+</button>
+                          </div>
+                          <button class="btn btn-link btn-sm text-danger mt-2 p-0 text-decoration-none">Remove</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <a href="#shop" class="btn btn-link text-decoration-none p-0 text-dark">
+                    <i class="bi bi-arrow-left me-2"></i>Continue Shopping
+                  </a>
+            </div>
+
+      <!-- Order Summary Sidebar -->
+            <div class="col-lg-4">
+              <div class="card border-0 shadow-sm p-3">
+                <h5 class="fw-bold mb-4">Order Summary</h5>
+                <div class="d-flex justify-content-between mb-2">
+                  <span>Subtotal</span>
+                  <span>Rs. 8,790</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                  <span>Shipping</span>
+                  <span class="text-success">Free</span>
+                </div>
+                <div class="d-flex justify-content-between mb-4">
+                  <span>Tax</span>
+                  <span>Rs. 250</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-4">
+                  <strong class="fs-5">Total</strong>
+                  <strong class="fs-5 text-danger">Rs. 9040</strong>
+                </div>
+                <button class="btn btn-danger btn-lg w-100 shadow-sm">Proceed to Checkout</button>
+          
+                <div class="mt-4">
+                  <p class="small text-muted mb-2">We Accept:</p>
+                  <div class="fs-3">
+                    <i class="bi bi-credit-card-2-front me-2"></i>
+                    <i class="bi bi-paypal me-2"></i>
+                    <i class="bi bi-apple me-2"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> 
+
+      <!--Footer-->
+      <footer class="bg-dark text-light pt-5 pb-4">
+        <div class="container text-center text-md-start">
+          <div class="row text-center text-md-start">
+
+          <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+            <h5 class="text-uppercase mb-4 fw-bold text-danger">ShopBridge</h5>
+            <p>Bridging the gap between premium brands and your doorstep. We provide quality, reliability, and style in every delivery.</p>
+          </div>
+
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+            <h5 class="text-uppercase mb-4 fw-bold text-white">Quick Links</h5>
+            <p><a href="#" class="text-light text-decoration-none small">Home</a></p>
+            <p><a href="#about" class="text-light text-decoration-none small">About Us</a></p>
+            <p><a href="#shop" class="text-light text-decoration-none small">Shop</a></p>
+            <p><a href="#" class="text-light text-decoration-none small">Contact</a></p>
+          </div>
+
+          <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+            <h5 class="text-uppercase mb-4 fw-bold text-white">Support</h5>
+            <p><a href="#" class="text-light text-decoration-none small">My Account</a></p>
+            <p><a href="#" class="text-light text-decoration-none small">Shipping Policy</a></p>
+            <p><a href="#" class="text-light text-decoration-none small">Returns & Refunds</a></p>
+            <p><a href="#" class="text-light text-decoration-none small">Privacy Policy</a></p>
+          </div>
+
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+            <h5 class="text-uppercase mb-4 fw-bold text-white">Contact</h5>
+            <p><i class="bi bi-house-fill me-2"></i> Autobahn Hyderabad</p>
+            <p><i class="bi bi-envelope-fill me-2"></i> support@shopbridge.com</p>
+            <p><i class="bi bi-telephone-fill me-2"></i> +92 234 567 890</p>
+          </div>
+        </div>
+
+        <hr class="mb-4 mt-5">
+
+        <div class="row align-items-center">
+          <div class="col-md-7 col-lg-8">
+            <p class="small text-muted">© 2026 Copyright <strong>ShopBridge</strong>. All Rights Reserved.</p>
+          </div>
+          <div class="col-md-5 col-lg-4">
+            <div class="text-center text-md-end">
+              <ul class="list-unstyled list-inline mb-0">
+                <li class="list-inline-item">
+                  <a href="#" class="btn-floating btn-sm text-light fs-4"><i class="bi bi-facebook"></i></a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#" class="btn-floating btn-sm text-light fs-4"><i class="bi bi-twitter-x"></i></a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#" class="btn-floating btn-sm text-light fs-4"><i class="bi bi-instagram"></i></a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#" class="btn-floating btn-sm text-light fs-4"><i class="bi bi-linkedin"></i></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--Login Register Form-->
+    <!-- Auth Modal -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg">
+          <div class="modal-header border-0 pb-0">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body p-4">
+            <ul class="nav nav-pills nav-justified mb-4" id="pills-tab" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-bold" id="pills-login-tab" data-bs-toggle="pill" data-bs-target="#pills-login" type="button" role="tab">Login</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link fw-bold" id="pills-register-tab" data-bs-toggle="pill" data-bs-target="#pills-register" type="button" role="tab">Register</button>
+              </li>
+            </ul>
+
+            <div class="tab-content" id="pills-tabContent">
+          <!-- Login Form -->
+              <div class="tab-pane fade show active" id="pills-login" role="tabpanel">
+                <form>
+                  <div class="mb-3">
+                    <label class="form-label small fw-bold">Email Address</label>
+                    <input type="email" class="form-control" placeholder="example123@gmail.com">
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label small fw-bold">Password</label>
+                    <input type="password" class="form-control" placeholder="Enter password">
+                  </div>
+                  <div class="d-flex justify-content-between mb-4">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="rememberMe">
+                      <label class="form-check-label small" for="rememberMe">Remember me</label>
+                    </div>
+                    <a href="#" class="small text-decoration-none">Forgot Password?</a>
+                  </div>
+                  <button type="submit" class="btn btn-dark w-100 py-2">Login to ShopBridge</button>
+                </form>
+              </div>
+
+          <!-- Register Form -->
+              <div class="tab-pane fade" id="pills-register" role="tabpanel">
+                <form>
+                <div class="mb-3">
+                  <label class="form-label small fw-bold">Full Name</label>
+                  <input type="text" class="form-control" placeholder="Saloni Rathore">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-bold">Email Address</label>
+                  <input type="email" class="form-control" placeholder="example123@gmail.com">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label small fw-bold">Password</label>
+                  <input type="password" class="form-control" placeholder="Create a password">
+                </div>
+                <div class="form-check mb-4">
+                  <input class="form-check-input" type="checkbox" id="terms" required>
+                  <label class="form-check-label small" for="terms">
+                    I agree to the <a href="#">Terms & Conditions</a>
+                  </label>
+                </div>
+                <button type="submit" class="btn btn-dark w-100 py-2">Create Account</button>
+              </form>
+            </div>
+          </div>
+        
+        <!-- Social Login -->
+          <div class="text-center mt-4">
+            <p class="text-muted small">Or sign in with</p>
+            <div class="d-flex justify-content-center gap-3">
+              <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-google me-2"></i>Google</button>
+              <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-facebook me-2"></i>Facebook</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
